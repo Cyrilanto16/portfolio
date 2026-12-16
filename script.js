@@ -88,8 +88,18 @@ document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 })();
 
 // PUBLICATION MODAL
-// Change 'changeme' to your real password before sharing the site:
-const PUB_PASSWORD = 'changeme';
+// Password is stored as a SHA-256 hash — the plain text never appears in public code.
+// To set your password:
+//   1. Open any browser console and run:
+//      crypto.subtle.digest('SHA-256', new TextEncoder().encode('YourPassword'))
+//        .then(b => console.log(Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,'0')).join('')))
+//   2. Copy the printed hash and replace the value below.
+const PUB_PASSWORD_HASH = 'placeholder_replace_with_your_sha256_hash';
+
+async function sha256(str) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
 
 function openPubModal() {
   const modal = document.getElementById('pub-modal');
@@ -103,9 +113,10 @@ function closePubModal() {
   document.getElementById('pub-modal').style.display = 'none';
 }
 
-function checkPubPassword() {
+async function checkPubPassword() {
   const pwd = document.getElementById('pub-pwd').value;
-  if (pwd === PUB_PASSWORD) {
+  const hash = await sha256(pwd);
+  if (hash === PUB_PASSWORD_HASH) {
     closePubModal();
     // Replace the alert with: window.open('https://doi.org/YOUR_DOI', '_blank');
     alert('Access granted. Add your paper URL in script.js to open it automatically.');
