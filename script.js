@@ -14,8 +14,81 @@ const ro = new IntersectionObserver(entries => {
 }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 
+// NEURAL NETWORK BACKGROUND ANIMATION
+(function() {
+  const canvas = document.getElementById('neural-bg');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const NODE_COUNT = 60;
+  const MAX_DIST = 160;
+  const COLORS = ['99,102,241', '34,211,238', '167,139,250'];
+  let nodes = [], W, H;
+
+  function resize() {
+    W = canvas.width = canvas.offsetWidth || window.innerWidth;
+    H = canvas.height = canvas.offsetHeight || window.innerHeight;
+  }
+
+  function createNodes() {
+    nodes = Array.from({ length: NODE_COUNT }, () => ({
+      x: Math.random() * W,
+      y: Math.random() * H,
+      vx: (Math.random() - 0.5) * 0.4,
+      vy: (Math.random() - 0.5) * 0.4,
+      r: Math.random() * 1.8 + 0.8,
+      a: Math.random() * 0.5 + 0.25,
+      col: COLORS[Math.floor(Math.random() * COLORS.length)],
+    }));
+  }
+
+  function animate() {
+    ctx.clearRect(0, 0, W, H);
+
+    for (const n of nodes) {
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < 0) { n.x = 0; n.vx *= -1; }
+      if (n.x > W) { n.x = W; n.vx *= -1; }
+      if (n.y < 0) { n.y = 0; n.vy *= -1; }
+      if (n.y > H) { n.y = H; n.vy *= -1; }
+    }
+
+    // connections
+    for (let i = 0; i < nodes.length; i++) {
+      for (let j = i + 1; j < nodes.length; j++) {
+        const dx = nodes[i].x - nodes[j].x;
+        const dy = nodes[i].y - nodes[j].y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < MAX_DIST) {
+          ctx.beginPath();
+          ctx.moveTo(nodes[i].x, nodes[i].y);
+          ctx.lineTo(nodes[j].x, nodes[j].y);
+          ctx.strokeStyle = `rgba(99,102,241,${(1 - dist / MAX_DIST) * 0.18})`;
+          ctx.lineWidth = 0.6;
+          ctx.stroke();
+        }
+      }
+    }
+
+    // nodes with glow
+    for (const n of nodes) {
+      const grd = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, n.r * 5);
+      grd.addColorStop(0, `rgba(${n.col},${n.a * 0.5})`);
+      grd.addColorStop(1, `rgba(${n.col},0)`);
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r * 5, 0, Math.PI * 2);
+      ctx.fillStyle = grd; ctx.fill();
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${n.col},${n.a})`; ctx.fill();
+    }
+
+    requestAnimationFrame(animate);
+  }
+
+  resize(); createNodes(); animate();
+  window.addEventListener('resize', () => { resize(); createNodes(); }, { passive: true });
+})();
+
 // PUBLICATION MODAL
-// Set your access password here (change this to your real password):
+// Change 'changeme' to your real password before sharing the site:
 const PUB_PASSWORD = 'changeme';
 
 function openPubModal() {
@@ -34,8 +107,8 @@ function checkPubPassword() {
   const pwd = document.getElementById('pub-pwd').value;
   if (pwd === PUB_PASSWORD) {
     closePubModal();
-    // Add your paper URL here, e.g.: window.open('https://doi.org/10.1109/...', '_blank');
-    alert('Access granted. Add your paper URL to script.js to open the PDF.');
+    // Replace the alert with: window.open('https://doi.org/YOUR_DOI', '_blank');
+    alert('Access granted. Add your paper URL in script.js to open it automatically.');
   } else {
     document.getElementById('pub-error').style.display = 'block';
     document.getElementById('pub-pwd').value = '';

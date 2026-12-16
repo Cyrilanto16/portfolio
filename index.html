@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cyril Anto Justin Leo Rex Antoine — ML Engineer & AI Systems</title>
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
@@ -41,11 +41,7 @@
 
   <!-- HERO -->
   <section id="hero" class="hero">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="hblob hblob-1"></div>
-      <div class="hblob hblob-2"></div>
-      <div class="hblob hblob-3"></div>
-    </div>
+    <canvas id="neural-bg" aria-hidden="true"></canvas>
 
     <div class="container">
       <div class="hero-grid">
@@ -127,6 +123,7 @@
 
         <div class="exp-row reveal">
           <div class="exp-row-left">
+            <img src="assets/mcw-logo.png" alt="MulticoreWare" class="exp-logo-img" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>MCW</span>'">
             <span class="exp-tenure">Jul 2023 – Mar 2024</span>
           </div>
           <div class="exp-row-right">
@@ -135,7 +132,6 @@
                 <h3>Software Engineer — ML Frameworks &amp; Tools</h3>
                 <p class="exp-company">MulticoreWare Inc. <span>· Chennai, India</span></p>
               </div>
-              <img src="assets/mcw-logo.png" alt="MulticoreWare" class="exp-logo-img" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>MCW</span>'">
             </div>
             <ul class="exp-bullets">
               <li>Deployed and benchmarked deep learning models (YOLO, ResNet, Transformer architectures) across AI inference pipelines, running <strong>batch and online inference</strong> and serving models through <strong>FastAPI</strong> endpoints for product engineering teams.</li>
@@ -153,7 +149,7 @@
               <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"><span>Docker</span>
               <img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes"><span>Kubernetes</span>
               <span class="tag-plain">MLflow</span>
-              <img src="https://cdn.simpleicons.org/onnx/717272" alt="ONNX"><span>ONNX</span>
+              <img src="https://cdn.simpleicons.org/onnx/9ca3af" alt="ONNX"><span>ONNX</span>
               <span class="tag-plain">TVM</span>
               <img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>CI/CD</span>
             </div>
@@ -162,6 +158,7 @@
 
         <div class="exp-row reveal" style="--d:0.08s">
           <div class="exp-row-left">
+            <img src="assets/mcw-logo.png" alt="MulticoreWare" class="exp-logo-img" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>MCW</span>'">
             <span class="exp-tenure">Jan 2023 – Jul 2023</span>
           </div>
           <div class="exp-row-right">
@@ -170,7 +167,6 @@
                 <h3>Junior Engineer</h3>
                 <p class="exp-company">MulticoreWare Inc. <span>· Chennai, India</span></p>
               </div>
-              <img src="assets/mcw-logo.png" alt="MulticoreWare" class="exp-logo-img" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>MCW</span>'">
             </div>
             <ul class="exp-bullets">
               <li>Implemented and optimised IPC mechanisms (POSIX pipes, signals, polling) to improve multi-process responsiveness on Linux.</li>
@@ -190,6 +186,7 @@
 
         <div class="exp-row reveal" style="--d:0.16s">
           <div class="exp-row-left">
+            <img src="assets/scl-logo.png" alt="Sundaram Clayton" class="exp-logo-img exp-logo-dark" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>SCL</span>'">
             <span class="exp-tenure">Aug – Sep 2022</span>
           </div>
           <div class="exp-row-right">
@@ -198,7 +195,6 @@
                 <h3>Internship Trainee</h3>
                 <p class="exp-company">Sundaram Clayton Limited <span>· Chennai, India</span></p>
               </div>
-              <img src="assets/scl-logo.png" alt="Sundaram Clayton" class="exp-logo-img exp-logo-dark" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>SCL</span>'">
             </div>
             <ul class="exp-bullets">
               <li>Real-time troubleshooting and root-cause analysis to minimise operational downtime on the manufacturing floor.</li>
@@ -326,7 +322,7 @@
             <p class="proj-desc">Contributed bug fixes to the official PyTorch codebase, resolving edge-case failures in core framework components through code review and unit testing to improve robustness across training and inference workflows.</p>
             <div class="proj-tech-row">
               <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" onerror="this.style.display='none'">
-              <img src="https://cdn.simpleicons.org/github/555555" alt="GitHub" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/github/aaaaaa" alt="GitHub" onerror="this.style.display='none'">
               <span class="tag-plain">Unit Testing</span>
             </div>
           </div>
@@ -425,8 +421,8 @@
           <div class="mq-item"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS"><span>AWS</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt="Azure"><span>Azure</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks"><span>Databricks</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="PySpark"><span>PySpark</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/onnx/717272" alt="ONNX"><span>ONNX</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/githubcopilot/9ca3af" alt="GitHub Copilot"><span>GitHub Copilot</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt="VS Code"><span>VS Code</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/python/3776AB" alt=""><span>Python</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt=""><span>PyTorch</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt=""><span>TensorFlow</span></div>
@@ -437,8 +433,8 @@
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt=""><span>AWS</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt=""><span>Azure</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt=""><span>Databricks</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt=""><span>PySpark</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/onnx/717272" alt=""><span>ONNX</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/githubcopilot/9ca3af" alt=""><span>GitHub Copilot</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt=""><span>VS Code</span></div>
         </div>
       </div>
     </div>
@@ -450,26 +446,28 @@
           <div class="mq-item"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL"><span>MySQL</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>Jenkins</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux"><span>Linux</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/github/555555" alt="GitHub"><span>GitHub</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/github/aaaaaa" alt="GitHub"><span>GitHub</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn"><span>scikit-learn</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt="Airflow"><span>Airflow</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/apachekafka/231F20" alt="Kafka"><span>Kafka</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/apachekafka/aaaaaa" alt="Kafka"><span>Kafka</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/terraform/844FBA" alt="Terraform"><span>Terraform</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/jira/0052CC" alt="Jira"><span>Jira</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="PySpark"><span>PySpark</span></div>
           <div class="mq-item"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit"><span>Streamlit</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/openjdk/437291" alt="Java"><span>Java</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/microsoft/737373" alt="Microsoft 365"><span>Microsoft 365</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/notion/aaaaaa" alt="Notion"><span>Notion</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt=""><span>PostgreSQL</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt=""><span>MySQL</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt=""><span>Jenkins</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/linux/FCC624" alt=""><span>Linux</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/github/555555" alt=""><span>GitHub</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/github/aaaaaa" alt=""><span>GitHub</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt=""><span>scikit-learn</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt=""><span>Airflow</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apachekafka/231F20" alt=""><span>Kafka</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apachekafka/aaaaaa" alt=""><span>Kafka</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/terraform/844FBA" alt=""><span>Terraform</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/jira/0052CC" alt=""><span>Jira</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt=""><span>PySpark</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt=""><span>Streamlit</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/openjdk/437291" alt=""><span>Java</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/microsoft/737373" alt=""><span>Microsoft 365</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/notion/aaaaaa" alt=""><span>Notion</span></div>
         </div>
       </div>
     </div>
@@ -487,9 +485,10 @@
         <div class="skill-cat">
           <h4 class="skill-cat-title">LLM &amp; Agents</h4>
           <div class="skill-items">
-            <span>OpenAI API</span><span>RAG Pipelines</span><span>LangChain</span>
-            <span>Agentic AI</span><span>Prompt Engineering</span><span>LLM Evaluation</span>
-            <span>Vector Databases</span><span>n8n</span>
+            <span>OpenAI API</span><span>Claude</span><span>RAG Pipelines</span>
+            <span>LangChain</span><span>Agentic AI</span><span>Prompt Engineering</span>
+            <span>LLM Evaluation</span><span>Vector Databases</span><span>n8n</span>
+            <span>Cursor</span><span>GitHub Copilot</span>
           </div>
         </div>
         <div class="skill-cat">
@@ -501,11 +500,12 @@
           </div>
         </div>
         <div class="skill-cat">
-          <h4 class="skill-cat-title">Data &amp; Analytics</h4>
+          <h4 class="skill-cat-title">Data &amp; Tools</h4>
           <div class="skill-items">
             <span>PostgreSQL</span><span>MySQL</span><span>PySpark</span>
             <span>Databricks</span><span>Snowflake</span><span>Tableau</span>
-            <span>Power BI</span><span>Streamlit</span><span>Java</span>
+            <span>Power BI</span><span>Streamlit</span><span>Microsoft 365</span>
+            <span>VS Code</span><span>Notion</span><span>Java</span>
           </div>
         </div>
       </div>
@@ -524,14 +524,14 @@
 
       <div class="edu-duo">
         <div class="edu-block reveal">
-          <img src="https://logo.clearbit.com/universityofgalway.ie" alt="University of Galway" class="edu-logo" onerror="this.style.display='none'">
+          <img src="assets/galway-logo.png" alt="University of Galway" class="edu-logo">
           <h3>MSc Business Analytics</h3>
           <p class="edu-where">University of Galway · Ireland</p>
           <p class="edu-when">Sep 2024 – Nov 2025 · Upper Second-Class Honours (2:1)</p>
           <p class="edu-modules">Data Science &amp; Big Data Analytics · Decision Theory AI &amp; Analytics · Statistical Techniques · Database Systems · Business Modelling · Advanced Programming for Analytics</p>
         </div>
         <div class="edu-block reveal" style="--d:0.1s">
-          <img src="https://logo.clearbit.com/sairam.edu.in" alt="Sri Sairam Engineering College" class="edu-logo" onerror="this.style.display='none'">
+          <img src="assets/sairam-logo.png" alt="Sri Sairam Engineering College" class="edu-logo">
           <h3>BE Computer Science &amp; Engineering</h3>
           <p class="edu-where">Sri Sairam Engineering College · India</p>
           <p class="edu-when">Aug 2019 – Jul 2023 · CGPA 8.72 / 10 · First Class Honours</p>
@@ -614,6 +614,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
