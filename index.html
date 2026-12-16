@@ -4,40 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cyril Anto Justin Leo Rex Antoine — ML Engineer & AI Systems</title>
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <div id="cursorGlow" class="cursor-glow"></div>
 
   <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="nav-inner">
-      <a href="#hero" class="nav-logo">CA</a>
+      <a href="#hero" class="nav-logo">Cyril Anto</a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
+        <li><a href="#experience">Work</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Research</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <div class="nav-actions">
-        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav-burger" id="navBurger">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
     <div class="nav-drawer" id="navDrawer">
       <a href="#about">About</a>
-      <a href="#experience">Experience</a>
+      <a href="#experience">Work</a>
       <a href="#projects">Projects</a>
+      <a href="#publications">Research</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
@@ -46,55 +41,72 @@
 
   <!-- HERO -->
   <section id="hero" class="hero">
-    <div class="hero-blob b1"></div>
-    <div class="hero-blob b2"></div>
-    <div class="hero-blob b3"></div>
-    <div class="hero-content">
-      <div class="hero-eyebrow reveal-hero" style="--i:0">
-        <span class="live-dot"></span> Open to work
-      </div>
-      <h1 class="hero-name" style="--i:1">Cyril Anto Justin Leo Rex Antoine</h1>
-      <p class="hero-role reveal-hero" style="--i:2">
-        ML Engineer &amp; <span class="typed-text" id="typingText"></span><span class="typed-cursor">|</span>
-      </p>
-      <p class="hero-tagline reveal-hero" style="--i:3">
-        Building AI systems that generate insights and act on them.<br/>
-        RAG pipelines · Agentic workflows · Production ML at scale.
-      </p>
-      <div class="hero-cta-row reveal-hero" style="--i:4">
-        <a href="mailto:justincyrilanto@gmail.com" class="cta-primary">Get in touch</a>
-        <a href="#projects" class="cta-ghost">View projects</a>
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hblob hblob-1"></div>
+      <div class="hblob hblob-2"></div>
+      <div class="hblob hblob-3"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-eyebrow reveal-hero" style="--i:0">
+            <span class="live-dot"></span>
+            <span>Open to work</span>
+          </div>
+          <h1 class="hero-name">
+            Cyril Anto<br>Justin Leo<br>Rex Antoine
+          </h1>
+        </div>
+        <div class="hero-right reveal-hero" style="--i:2">
+          <div class="hero-tags">
+            <span class="htag">ML Engineering</span>
+            <span class="htag">Agentic AI</span>
+            <span class="htag">LLM &amp; RAG</span>
+            <span class="htag htag-accent">MLOps &amp; Infra</span>
+          </div>
+          <p class="hero-tagline">
+            Building AI systems that generate insights and act on them.<br>
+            RAG pipelines · Agentic workflows · Production ML at scale.
+          </p>
+          <div class="hero-cta-row">
+            <a href="mailto:justincyrilanto@gmail.com" class="cta-primary">Get in touch</a>
+            <a href="#projects" class="cta-ghost">View work ↓</a>
+          </div>
+        </div>
       </div>
     </div>
-    <a href="#about" class="scroll-arrow">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-    </a>
+    <div class="hero-rule"></div>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="section">
     <div class="container">
-      <div class="about-layout">
-        <div class="about-headline reveal">
-          <p class="section-eyebrow">About</p>
-          <h2>Building AI that <em>acts</em>,<br/>not just predicts.</h2>
-          <p class="about-bio">ML Engineer at the intersection of AI engineering and business analytics. Experienced in deploying deep learning models and Transformer architectures into production, building agentic AI systems, and designing end-to-end pipelines that are reliable, explainable, and built to last.</p>
-          <div class="about-contact-row">
-            <a href="mailto:justincyrilanto@gmail.com" class="text-link">justincyrilanto@gmail.com</a>
-            <span>·</span>
-            <a href="https://linkedin.com/in/reachcyrilanto" target="_blank" class="text-link">LinkedIn</a>
-            <span>·</span>
-            <a href="https://github.com/Cyrilanto16" target="_blank" class="text-link">GitHub</a>
+      <div class="sec-label reveal">
+        <span class="sec-idx">01</span>
+        <span class="sec-line"></span>
+      </div>
+      <p class="section-eyebrow reveal">About</p>
+
+      <div class="about-layout reveal" style="--d:0.05s">
+        <div class="about-photo-col">
+          <div class="profile-float">
+            <div class="profile-wrap">
+              <div class="profile-ring"></div>
+              <img src="assets/profile.jpg" alt="Cyril Anto Justin Leo Rex Antoine" class="profile-img">
+            </div>
           </div>
         </div>
-        <div class="stats-grid reveal" style="--d:0.15s">
-          <div class="stat-block">
-            <span class="stat-n" data-count="2">2</span><span class="stat-n">+</span>
-            <span class="stat-l">Years of experience</span>
-          </div>
-          <div class="stat-block">
-            <span class="stat-n" data-count="5">5</span><span class="stat-n">+</span>
-            <span class="stat-l">AI/ML projects shipped</span>
+        <div class="about-content-col">
+          <h2 class="about-headline">AI Engineer passionate about building <em>intelligent systems</em></h2>
+          <p class="about-bio">I work at the intersection of deep learning, LLMs, and production infrastructure — focused on building AI systems that don't just generate insights, but act on them.</p>
+          <p class="about-bio">At MulticoreWare, I took transformer and deep learning models from research to production: running batch and online inference pipelines, serving models through FastAPI, containerising with Docker and Kubernetes, and tracking model health in MLflow. That hands-on systems work shaped a core belief — the most valuable AI is reliable AI.</p>
+          <p class="about-bio">Today I focus on agentic AI: RAG pipelines, LLM-powered workflows, and end-to-end automation that operates autonomously while remaining safe and observable on sensitive data. I keep business impact central by bridging model outputs with Tableau and Power BI analytics.</p>
+          <p class="about-bio about-closer">The shift in AI isn't about smarter models — it's about systems that act.</p>
+          <div class="about-links">
+            <a href="mailto:justincyrilanto@gmail.com" class="text-link">justincyrilanto@gmail.com</a>
+            <a href="https://linkedin.com/in/reachcyrilanto" target="_blank" class="text-link">LinkedIn</a>
+            <a href="https://github.com/Cyrilanto16" target="_blank" class="text-link">GitHub</a>
           </div>
         </div>
       </div>
@@ -104,77 +116,98 @@
   <!-- EXPERIENCE -->
   <section id="experience" class="section section-alt">
     <div class="container">
+      <div class="sec-label reveal">
+        <span class="sec-idx">02</span>
+        <span class="sec-line"></span>
+      </div>
       <p class="section-eyebrow reveal">Experience</p>
       <h2 class="section-h2 reveal" style="--d:0.05s">Where I've Worked</h2>
+
       <div class="exp-list">
 
-        <div class="exp-card reveal">
-          <div class="exp-top">
-            <div class="exp-logo-box">
-              <img src="https://logo.clearbit.com/multicorewareinc.com" alt="MulticoreWare" class="exp-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-              <div class="exp-logo-text" style="display:none">MCW</div>
-            </div>
-            <div class="exp-meta">
-              <h3>Software Engineer — AI Systems &amp; Analytics</h3>
-              <p class="exp-company">MulticoreWare Inc. <span>Chennai, India</span></p>
-            </div>
+        <div class="exp-row reveal">
+          <div class="exp-row-left">
             <span class="exp-tenure">Jul 2023 – Mar 2024</span>
           </div>
-          <ul class="exp-bullets">
-            <li>Deployed and benchmarked deep learning models (YOLO, ResNet, Transformers) across AI inference pipelines, translating performance data into actionable optimisation insights.</li>
-            <li>Optimised model compilation across <strong>TVM and the Buda compiler stack</strong> — debugging integration failures, resolving graph compilation issues, streamlining hardware validation.</li>
-            <li>Converted <strong>PyTorch models to ONNX</strong>, resolving serialisation and operator edge cases to stabilise deployment across hardware targets.</li>
-            <li>Built automated unit testing and validation suites within <strong>CI/CD pipelines</strong>, supporting scalable and reliable AI product delivery.</li>
-          </ul>
-          <div class="exp-tags">
-            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python"><span>Python</span>
-            <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch"><span>PyTorch</span>
-            <img src="https://cdn.simpleicons.org/onnx/717272" alt="ONNX"><span>ONNX</span>
-            <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"><span>Docker</span>
-            <img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>Jenkins</span>
+          <div class="exp-row-right">
+            <div class="exp-row-top">
+              <div>
+                <h3>Software Engineer — ML Frameworks &amp; Tools</h3>
+                <p class="exp-company">MulticoreWare Inc. <span>· Chennai, India</span></p>
+              </div>
+              <img src="assets/mcw-logo.png" alt="MulticoreWare" class="exp-logo-img" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>MCW</span>'">
+            </div>
+            <ul class="exp-bullets">
+              <li>Deployed and benchmarked deep learning models (YOLO, ResNet, Transformer architectures) across AI inference pipelines, running <strong>batch and online inference</strong> and serving models through <strong>FastAPI</strong> endpoints for product engineering teams.</li>
+              <li>Optimised model compilation across <strong>TVM and the Buda compiler stack</strong> — debugging integration failures, resolving graph compilation issues, and streamlining validation across hardware targets.</li>
+              <li>Turned research code into tested <strong>Python and PySpark</strong> pipelines for ML model validation and analytics reporting, improving visibility into model performance metrics.</li>
+              <li>Containerised inference workloads with <strong>Docker</strong>, orchestrated on <strong>Kubernetes</strong>, and tracked experiments, model versioning, and quality metrics in <strong>MLflow</strong> across releases.</li>
+              <li>Validated cross-framework compatibility by converting <strong>PyTorch models to ONNX</strong>, resolving serialisation and operator edge cases across hardware targets.</li>
+              <li>Built automated validation suites within <strong>CI/CD pipelines</strong>; collaborated cross-functionally with hardware and compiler teams and mentored junior engineers through onboarding and code reviews.</li>
+            </ul>
+            <div class="exp-tags">
+              <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python"><span>Python</span>
+              <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch"><span>PyTorch</span>
+              <img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="PySpark"><span>PySpark</span>
+              <img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI"><span>FastAPI</span>
+              <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"><span>Docker</span>
+              <img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes"><span>Kubernetes</span>
+              <span class="tag-plain">MLflow</span>
+              <img src="https://cdn.simpleicons.org/onnx/717272" alt="ONNX"><span>ONNX</span>
+              <span class="tag-plain">TVM</span>
+              <img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>CI/CD</span>
+            </div>
           </div>
         </div>
 
-        <div class="exp-card reveal" style="--d:0.08s">
-          <div class="exp-top">
-            <div class="exp-logo-box">
-              <img src="https://logo.clearbit.com/multicorewareinc.com" alt="MulticoreWare" class="exp-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-              <div class="exp-logo-text" style="display:none">MCW</div>
-            </div>
-            <div class="exp-meta">
-              <h3>Junior Engineer</h3>
-              <p class="exp-company">MulticoreWare Inc. <span>Chennai, India</span></p>
-            </div>
+        <div class="exp-row reveal" style="--d:0.08s">
+          <div class="exp-row-left">
             <span class="exp-tenure">Jan 2023 – Jul 2023</span>
           </div>
-          <ul class="exp-bullets">
-            <li>Implemented and optimised IPC mechanisms (POSIX pipes, signals, polling) to improve multi-process responsiveness on Linux.</li>
-            <li>Profiled runtime behaviour, identified contention bottlenecks, and reduced IPC latency across service boundaries.</li>
-          </ul>
-          <div class="exp-tags">
-            <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux"><span>Linux</span>
-            <span class="tag-plain">C</span><span class="tag-plain">IPC</span><span class="tag-plain">Multi-threading</span>
+          <div class="exp-row-right">
+            <div class="exp-row-top">
+              <div>
+                <h3>Junior Engineer</h3>
+                <p class="exp-company">MulticoreWare Inc. <span>· Chennai, India</span></p>
+              </div>
+              <img src="assets/mcw-logo.png" alt="MulticoreWare" class="exp-logo-img" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>MCW</span>'">
+            </div>
+            <ul class="exp-bullets">
+              <li>Implemented and optimised IPC mechanisms (POSIX pipes, signals, polling) to improve multi-process responsiveness on Linux.</li>
+              <li>Designed and executed comprehensive test plans for IPC modules, performing root-cause analysis on high-priority defects to improve system stability.</li>
+              <li>Profiled runtime behaviour, identified contention bottlenecks, and reduced IPC latency across service boundaries.</li>
+              <li>Wrote design docs and runbooks in <strong>Confluence</strong> covering system behaviour, failure patterns, and resolution workflows.</li>
+            </ul>
+            <div class="exp-tags">
+              <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux"><span>Linux</span>
+              <span class="tag-plain">C</span>
+              <span class="tag-plain">IPC</span>
+              <span class="tag-plain">Multi-threading</span>
+              <span class="tag-plain">Confluence</span>
+            </div>
           </div>
         </div>
 
-        <div class="exp-card reveal" style="--d:0.16s">
-          <div class="exp-top">
-            <div class="exp-logo-box">
-              <img src="https://logo.clearbit.com/sundaramclayton.com" alt="Sundaram Clayton" class="exp-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-              <div class="exp-logo-text" style="display:none">SCL</div>
-            </div>
-            <div class="exp-meta">
-              <h3>Internship Trainee</h3>
-              <p class="exp-company">Sundaram Clayton Limited <span>Chennai, India</span></p>
-            </div>
+        <div class="exp-row reveal" style="--d:0.16s">
+          <div class="exp-row-left">
             <span class="exp-tenure">Aug – Sep 2022</span>
           </div>
-          <ul class="exp-bullets">
-            <li>Real-time troubleshooting and root-cause analysis to minimise operational downtime on the manufacturing floor.</li>
-            <li>Structured troubleshooting checklists to streamline incident diagnosis and handover across shifts.</li>
-          </ul>
-          <div class="exp-tags">
-            <span class="tag-plain">Root Cause Analysis</span><span class="tag-plain">Systems Analysis</span>
+          <div class="exp-row-right">
+            <div class="exp-row-top">
+              <div>
+                <h3>Internship Trainee</h3>
+                <p class="exp-company">Sundaram Clayton Limited <span>· Chennai, India</span></p>
+              </div>
+              <img src="assets/scl-logo.png" alt="Sundaram Clayton" class="exp-logo-img exp-logo-dark" onerror="this.outerHTML='<span class=&quot;exp-logo-sm&quot;>SCL</span>'">
+            </div>
+            <ul class="exp-bullets">
+              <li>Real-time troubleshooting and root-cause analysis to minimise operational downtime on the manufacturing floor.</li>
+              <li>Structured troubleshooting checklists to streamline incident diagnosis and handover across shifts.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="tag-plain">Root Cause Analysis</span>
+              <span class="tag-plain">Systems Analysis</span>
+            </div>
           </div>
         </div>
 
@@ -185,71 +218,182 @@
   <!-- PROJECTS -->
   <section id="projects" class="section">
     <div class="container">
+      <div class="sec-label reveal">
+        <span class="sec-idx">03</span>
+        <span class="sec-line"></span>
+      </div>
       <p class="section-eyebrow reveal">Projects</p>
       <h2 class="section-h2 reveal" style="--d:0.05s">Selected Work</h2>
-      <div class="bento-grid reveal" style="--d:0.1s">
 
-        <!-- Featured — spans 2 rows -->
-        <div class="bento-feat">
-          <div class="bento-feat-bg"></div>
-          <div class="bento-feat-glyph">RAG</div>
-          <div class="bento-feat-body">
-            <span class="proj-tag-pill">Featured</span>
-            <h3>RAG-Based Product Catalogue Assistant</h3>
-            <p>Two-stage RAG pipeline — ingestion, chunking, vector storage, semantic retrieval. Zero hallucination by design.</p>
-            <ul class="proj-facts">
-              <li>Embedding-based semantic search</li>
-              <li>Grounded answers — no hallucination</li>
-            </ul>
+      <div class="proj-list">
+
+        <div class="proj-row reveal">
+          <span class="proj-idx">01</span>
+          <div class="proj-row-body">
+            <div class="proj-row-top">
+              <div>
+                <span class="proj-cat">RAG · LLM · Agentic AI</span>
+                <h3 class="proj-title">RAG-Based Product Catalogue Assistant</h3>
+              </div>
+              <span class="proj-badge featured-badge">Featured</span>
+            </div>
+            <p class="proj-desc">Two-stage RAG pipeline (ingestion + retrieval) for an enterprise knowledge assistant. Applied NLP document processing to extract and chunk catalogue text, generated embeddings stored in a vector database for semantic retrieval. Implemented an AI agent that retrieves relevant chunks and generates grounded, accurate answers — zero hallucination by design.</p>
             <div class="proj-tech-row">
               <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
               <img src="https://cdn.simpleicons.org/openai/10a37f" alt="OpenAI" onerror="this.style.display='none'">
+              <span class="tag-plain">LangChain</span>
+              <span class="tag-plain">Vector DB</span>
+              <span class="tag-plain">NLP</span>
+              <span class="tag-plain">Embeddings</span>
             </div>
           </div>
         </div>
 
-        <!-- Tile 1 -->
-        <div class="bento-tile" style="--gc:linear-gradient(135deg,#130800,#080404)">
-          <span class="tile-label">AWS · n8n</span>
-          <h4>AI-Driven Server Incident Monitoring</h4>
-          <p>Python pipeline using AWS CloudWatch and n8n to auto-generate AI incident summaries, accelerating root-cause analysis.</p>
-          <div class="proj-tech-row">
-            <img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS" onerror="this.style.display='none'">
-            <img src="https://cdn.simpleicons.org/openai/10a37f" alt="OpenAI" onerror="this.style.display='none'">
-            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
+        <div class="proj-row reveal" style="--d:0.05s">
+          <span class="proj-idx">02</span>
+          <div class="proj-row-body">
+            <div class="proj-row-top">
+              <div>
+                <span class="proj-cat">AWS · Automation · LLM</span>
+                <h3 class="proj-title">AI-Driven Server Incident Monitoring</h3>
+              </div>
+            </div>
+            <p class="proj-desc">Python-based monitoring pipeline using AWS CloudWatch and n8n workflows to collect system data, analyse logs, and generate automated incident reports. Configured CloudWatch alerts to trigger n8n workflows that generated AI-based incident summaries via OpenAI API, with analytics dashboards surfacing recurring failure patterns and operational trends.</p>
+            <div class="proj-tech-row">
+              <img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/openai/10a37f" alt="OpenAI" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
+              <span class="tag-plain">CloudWatch</span>
+              <span class="tag-plain">n8n</span>
+              <span class="tag-plain">REST APIs</span>
+            </div>
           </div>
         </div>
 
-        <!-- Tile 2 -->
-        <div class="bento-tile" style="--gc:linear-gradient(135deg,#001525,#040810)">
-          <span class="tile-label tile-stat-badge">96% accuracy</span>
-          <h4>Storm Analysis in Ireland</h4>
-          <p>LSTM + XGBoost on 60,000+ ERA5 meteorological data points with geospatial county-level vulnerability heatmaps.</p>
-          <div class="proj-tech-row">
-            <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="TensorFlow" onerror="this.style.display='none'">
-            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
+        <div class="proj-row reveal" style="--d:0.1s">
+          <span class="proj-idx">03</span>
+          <div class="proj-row-body">
+            <div class="proj-row-top">
+              <div>
+                <span class="proj-cat">Time Series · Geospatial · ML</span>
+                <h3 class="proj-title">Storm Analysis in Ireland</h3>
+              </div>
+              <span class="proj-badge stat-badge">96% accuracy</span>
+            </div>
+            <p class="proj-desc">Hybrid ML framework using LSTM for sequential weather forecasting and Random Forest + XGBoost for storm severity classification on 60,000+ ERA5 meteorological data points. Developed a county-level vulnerability index with demographic and socioeconomic data, with geospatial mapping tools generating interactive risk heatmaps for decision-makers.</p>
+            <div class="proj-tech-row">
+              <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="TensorFlow" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
+              <span class="tag-plain">LSTM</span>
+              <span class="tag-plain">XGBoost</span>
+              <span class="tag-plain">Random Forest</span>
+              <span class="tag-plain">scikit-learn</span>
+              <span class="tag-plain">Geospatial</span>
+            </div>
           </div>
         </div>
 
-        <!-- Tile 3 -->
-        <div class="bento-tile" style="--gc:linear-gradient(135deg,#150010,#080408)">
-          <span class="tile-label">Deep Learning</span>
-          <h4>Network Intrusion Detection</h4>
-          <p>RNN-based NIDS detecting cyber attacks on public cybersecurity datasets with custom preprocessing pipeline.</p>
-          <div class="proj-tech-row">
-            <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" onerror="this.style.display='none'">
-            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
+        <div class="proj-row reveal" style="--d:0.15s">
+          <span class="proj-idx">04</span>
+          <div class="proj-row-body">
+            <div class="proj-row-top">
+              <div>
+                <span class="proj-cat">Deep Learning · Security</span>
+                <h3 class="proj-title">Network Intrusion Detection System</h3>
+              </div>
+            </div>
+            <p class="proj-desc">RNN-based Network Intrusion Detection System (NIDS) detecting cyber attacks on public cybersecurity datasets. Built a custom preprocessing pipeline for network traffic data with sequence modelling for anomaly detection.</p>
+            <div class="proj-tech-row">
+              <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">
+              <span class="tag-plain">RNN</span>
+              <span class="tag-plain">Anomaly Detection</span>
+              <span class="tag-plain">scikit-learn</span>
+            </div>
           </div>
         </div>
 
-        <!-- Tile 4 -->
-        <div class="bento-tile" style="--gc:linear-gradient(135deg,#0d1000,#060804)">
-          <span class="tile-label open-badge">Open Source</span>
-          <h4>PyTorch Contributions</h4>
-          <p>Bug fixes and enhancements to the official PyTorch repo. Resolved edge-case failures in core components.</p>
-          <div class="proj-tech-row">
-            <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" onerror="this.style.display='none'">
-            <img src="https://cdn.simpleicons.org/github/aaaaaa" alt="GitHub" onerror="this.style.display='none'">
+        <div class="proj-row reveal" style="--d:0.2s">
+          <span class="proj-idx">05</span>
+          <div class="proj-row-body">
+            <div class="proj-row-top">
+              <div>
+                <span class="proj-cat">Open Source</span>
+                <h3 class="proj-title">PyTorch Open Source Contributions</h3>
+              </div>
+              <span class="proj-badge open-badge">Open Source</span>
+            </div>
+            <p class="proj-desc">Contributed bug fixes to the official PyTorch codebase, resolving edge-case failures in core framework components through code review and unit testing to improve robustness across training and inference workflows.</p>
+            <div class="proj-tech-row">
+              <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/github/555555" alt="GitHub" onerror="this.style.display='none'">
+              <span class="tag-plain">Unit Testing</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="section section-alt">
+    <div class="container">
+      <div class="sec-label reveal">
+        <span class="sec-idx">04</span>
+        <span class="sec-line"></span>
+      </div>
+      <p class="section-eyebrow reveal">Research</p>
+      <h2 class="section-h2 reveal" style="--d:0.05s">Publications</h2>
+      <p class="pub-intro reveal" style="--d:0.1s">Peer-reviewed IEEE research. Full paper access is gated — request by email or enter the access password.</p>
+
+      <div class="pub-list">
+
+        <div class="pub-entry reveal">
+          <div class="pub-year-col">
+            <span class="pub-year">2025</span>
+            <span class="pub-peer-badge">IEEE</span>
+          </div>
+          <div class="pub-body">
+            <span class="pub-venue">IEEE EDCT 2025 · Peer-Reviewed</span>
+            <h3 class="pub-title">Attention-Enhanced Deep Learning Models for Accurate Liver Lesion Segmentation in CT Imaging</h3>
+            <p class="pub-authors">Cyril Anto Justin Leo Rex Antoine, et al.</p>
+            <p class="pub-abstract">Developed an attention-enhanced U-Net with hierarchical self-attention encoding and dual-scale channel recalibration, achieving 94.8% Dice score, 95.7% precision, and 90.2% Jaccard index on a large contrast-enhanced liver CT dataset. Designed a boundary-preserving decoder achieving real-time inference at 21.7 FPS, delivering a clinically viable lesion detection system.</p>
+            <p class="pub-doi">doi.org/<span>10.1109/EDCT65302.2025.11495746</span></p>
+            <div class="pub-tags">
+              <span>U-Net</span><span>Self-Attention</span><span>Medical Imaging</span><span>PyTorch</span>
+            </div>
+            <div class="pub-actions">
+              <button class="pub-btn" onclick="openPubModal()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Access Paper
+              </button>
+              <a href="mailto:justincyrilanto@gmail.com?subject=Paper Access: Liver Lesion CT Segmentation" class="pub-request-link">Request via email →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pub-entry reveal" style="--d:0.08s">
+          <div class="pub-year-col">
+            <span class="pub-year">2026</span>
+            <span class="pub-peer-badge">IEEE</span>
+          </div>
+          <div class="pub-body">
+            <span class="pub-venue">IEEE ICC-CNS 2026</span>
+            <h3 class="pub-title">IoT-Digital Twin Framework for Smart City Water Distribution</h3>
+            <p class="pub-authors">Cyril Anto Justin Leo Rex Antoine, et al.</p>
+            <p class="pub-abstract">Designed an IoT sensing layer streaming real-time data over MQTT into a calibrated EPANET digital twin. Used LSTM to forecast demand at 97% accuracy and an unsupervised autoencoder to catch 91% of leaks as they happened. Genetic algorithm pump scheduling reduced water loss by 22%, energy use by 21%, and operating costs by 27%.</p>
+            <p class="pub-doi">doi.org/<span>10.1109/ICC-CNS70518.2026.11606001</span></p>
+            <div class="pub-tags">
+              <span>LSTM</span><span>Autoencoder</span><span>IoT / MQTT</span><span>Digital Twin</span><span>EPANET</span>
+            </div>
+            <div class="pub-actions">
+              <button class="pub-btn" onclick="openPubModal()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Access Paper
+              </button>
+              <a href="mailto:justincyrilanto@gmail.com?subject=Paper Access: IoT Digital Twin" class="pub-request-link">Request via email →</a>
+            </div>
           </div>
         </div>
 
@@ -258,176 +402,183 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills" class="section section-alt">
+  <section id="skills" class="section">
     <div class="container">
+      <div class="sec-label reveal">
+        <span class="sec-idx">05</span>
+        <span class="sec-line"></span>
+      </div>
       <p class="section-eyebrow reveal">Skills</p>
       <h2 class="section-h2 reveal" style="--d:0.05s">Technical Stack</h2>
     </div>
 
-    <!-- Marquee row 1 -->
     <div class="marquee-wrap reveal" style="--d:0.1s">
       <div class="marquee">
         <div class="marquee-track">
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" aria-hidden="true"><span>Python</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="" aria-hidden="true"><span>PyTorch</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="" aria-hidden="true"><span>TensorFlow</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/onnx/717272" alt="" aria-hidden="true"><span>ONNX</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/openai/10a37f" alt="" aria-hidden="true"><span>OpenAI API</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="" aria-hidden="true"><span>FastAPI</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" aria-hidden="true"><span>Docker</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="" aria-hidden="true"><span>AWS</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt="" aria-hidden="true"><span>Azure</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/git/F05032" alt="" aria-hidden="true"><span>Git</span></div>
-          <!-- duplicate for seamless loop -->
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python"><span>Python</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch"><span>PyTorch</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="TensorFlow"><span>TensorFlow</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/openai/10a37f" alt="OpenAI"><span>OpenAI API</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI"><span>FastAPI</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"><span>Docker</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes"><span>Kubernetes</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS"><span>AWS</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt="Azure"><span>Azure</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks"><span>Databricks</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="PySpark"><span>PySpark</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/onnx/717272" alt="ONNX"><span>ONNX</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/python/3776AB" alt=""><span>Python</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt=""><span>PyTorch</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt=""><span>TensorFlow</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/onnx/717272" alt=""><span>ONNX</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/openai/10a37f" alt=""><span>OpenAI API</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/fastapi/009688" alt=""><span>FastAPI</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/docker/2496ED" alt=""><span>Docker</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt=""><span>Kubernetes</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt=""><span>AWS</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt=""><span>Azure</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/git/F05032" alt=""><span>Git</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt=""><span>Databricks</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt=""><span>PySpark</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/onnx/717272" alt=""><span>ONNX</span></div>
         </div>
       </div>
     </div>
 
-    <!-- Marquee row 2 (reverse) -->
     <div class="marquee-wrap marquee-reverse reveal" style="--d:0.15s">
       <div class="marquee">
         <div class="marquee-track">
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" aria-hidden="true"><span>PostgreSQL</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" aria-hidden="true"><span>MySQL</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" aria-hidden="true"><span>Databricks</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="" aria-hidden="true"><span>Jenkins</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="" aria-hidden="true"><span>Linux</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/jira/0052CC" alt="" aria-hidden="true"><span>Jira</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/github/aaaaaa" alt="" aria-hidden="true"><span>GitHub</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/openjdk/437291" alt="" aria-hidden="true"><span>Java</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="" aria-hidden="true"><span>scikit-learn</span></div>
-          <div class="mq-item"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" aria-hidden="true" onerror="this.src='https://cdn.simpleicons.org/powerbi/F2C811'"><span>Power BI</span></div>
-          <!-- duplicate -->
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL"><span>PostgreSQL</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL"><span>MySQL</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>Jenkins</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux"><span>Linux</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/github/555555" alt="GitHub"><span>GitHub</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn"><span>scikit-learn</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt="Airflow"><span>Airflow</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/apachekafka/231F20" alt="Kafka"><span>Kafka</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/terraform/844FBA" alt="Terraform"><span>Terraform</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/jira/0052CC" alt="Jira"><span>Jira</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit"><span>Streamlit</span></div>
+          <div class="mq-item"><img src="https://cdn.simpleicons.org/openjdk/437291" alt="Java"><span>Java</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt=""><span>PostgreSQL</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt=""><span>MySQL</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt=""><span>Databricks</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt=""><span>Jenkins</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/linux/FCC624" alt=""><span>Linux</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/jira/0052CC" alt=""><span>Jira</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/github/aaaaaa" alt=""><span>GitHub</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/openjdk/437291" alt=""><span>Java</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/github/555555" alt=""><span>GitHub</span></div>
           <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt=""><span>scikit-learn</span></div>
-          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="" onerror="this.src='https://cdn.simpleicons.org/powerbi/F2C811'"><span>Power BI</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt=""><span>Airflow</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/apachekafka/231F20" alt=""><span>Kafka</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/terraform/844FBA" alt=""><span>Terraform</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/jira/0052CC" alt=""><span>Jira</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt=""><span>Streamlit</span></div>
+          <div class="mq-item" aria-hidden="true"><img src="https://cdn.simpleicons.org/openjdk/437291" alt=""><span>Java</span></div>
         </div>
       </div>
     </div>
 
-    <!-- Skills grid -->
     <div class="container">
-      <div class="skills-grid reveal" style="--d:0.2s">
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" onerror="this.style.display='none'">Python</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" onerror="this.style.display='none'">PyTorch</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="TensorFlow" onerror="this.style.display='none'">TensorFlow</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/onnx/717272" alt="ONNX" onerror="this.style.display='none'">ONNX</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/openai/10a37f" alt="OpenAI" onerror="this.style.display='none'">OpenAI API</div>
-        <div class="skill-pill no-img">LLMs</div>
-        <div class="skill-pill no-img">RAG Pipelines</div>
-        <div class="skill-pill no-img">LangChain</div>
-        <div class="skill-pill no-img">Agentic AI</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" onerror="this.style.display='none'">FastAPI</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" onerror="this.style.display='none'">PostgreSQL</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" onerror="this.style.display='none'">MySQL</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS" onerror="this.style.display='none'">AWS</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt="Azure" onerror="this.style.display='none'">Azure</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" onerror="this.style.display='none'">Docker</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/git/F05032" alt="Git" onerror="this.style.display='none'">Git</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins" onerror="this.style.display='none'">Jenkins</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" onerror="this.style.display='none'">Databricks</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="Power BI" onerror="this.src='https://cdn.simpleicons.org/powerbi/F2C811'; this.onerror=null">Power BI</div>
-        <div class="skill-pill no-img">LSTM · XGBoost</div>
-        <div class="skill-pill no-img">Prompt Engineering</div>
-        <div class="skill-pill"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" onerror="this.style.display='none'">Linux</div>
-        <div class="skill-pill no-img">CI/CD</div>
-        <div class="skill-pill no-img">Agile / Scrum</div>
+      <div class="skills-cats reveal" style="--d:0.2s">
+        <div class="skill-cat">
+          <h4 class="skill-cat-title">AI / ML</h4>
+          <div class="skill-items">
+            <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>ONNX</span>
+            <span>scikit-learn</span><span>XGBoost</span><span>LSTM</span><span>NLP</span>
+            <span>OCR</span><span>Model Monitoring</span><span>Anomaly Detection</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h4 class="skill-cat-title">LLM &amp; Agents</h4>
+          <div class="skill-items">
+            <span>OpenAI API</span><span>RAG Pipelines</span><span>LangChain</span>
+            <span>Agentic AI</span><span>Prompt Engineering</span><span>LLM Evaluation</span>
+            <span>Vector Databases</span><span>n8n</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h4 class="skill-cat-title">MLOps &amp; Cloud</h4>
+          <div class="skill-items">
+            <span>AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span>
+            <span>MLflow</span><span>Airflow</span><span>Kafka</span><span>Terraform</span>
+            <span>FastAPI</span><span>Jenkins</span><span>CI/CD</span><span>Linux</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h4 class="skill-cat-title">Data &amp; Analytics</h4>
+          <div class="skill-items">
+            <span>PostgreSQL</span><span>MySQL</span><span>PySpark</span>
+            <span>Databricks</span><span>Snowflake</span><span>Tableau</span>
+            <span>Power BI</span><span>Streamlit</span><span>Java</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- EDUCATION -->
-  <section id="education" class="section">
+  <section id="education" class="section section-alt">
     <div class="container">
+      <div class="sec-label reveal">
+        <span class="sec-idx">06</span>
+        <span class="sec-line"></span>
+      </div>
       <p class="section-eyebrow reveal">Education</p>
       <h2 class="section-h2 reveal" style="--d:0.05s">Academic Background</h2>
-      <div class="edu-duo">
 
+      <div class="edu-duo">
         <div class="edu-block reveal">
-          <div class="edu-block-top">
-            <div class="edu-uni-logo">
-              <img src="https://logo.clearbit.com/universityofgalway.ie" alt="University of Galway" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-              <div class="edu-uni-initials" style="display:none">UG</div>
-            </div>
-          </div>
+          <img src="https://logo.clearbit.com/universityofgalway.ie" alt="University of Galway" class="edu-logo" onerror="this.style.display='none'">
           <h3>MSc Business Analytics</h3>
           <p class="edu-where">University of Galway · Ireland</p>
-          <p class="edu-when">Sep 2024 – Nov 2025</p>
+          <p class="edu-when">Sep 2024 – Nov 2025 · Upper Second-Class Honours (2:1)</p>
           <p class="edu-modules">Data Science &amp; Big Data Analytics · Decision Theory AI &amp; Analytics · Statistical Techniques · Database Systems · Business Modelling · Advanced Programming for Analytics</p>
         </div>
-
         <div class="edu-block reveal" style="--d:0.1s">
-          <div class="edu-block-top">
-            <div class="edu-uni-logo">
-              <img src="https://logo.clearbit.com/sairam.edu.in" alt="Sri Sairam Engineering College" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-              <div class="edu-uni-initials" style="display:none">SSE</div>
-            </div>
-          </div>
+          <img src="https://logo.clearbit.com/sairam.edu.in" alt="Sri Sairam Engineering College" class="edu-logo" onerror="this.style.display='none'">
           <h3>BE Computer Science &amp; Engineering</h3>
           <p class="edu-where">Sri Sairam Engineering College · India</p>
-          <p class="edu-when">Aug 2019 – Jul 2023</p>
+          <p class="edu-when">Aug 2019 – Jul 2023 · CGPA 8.72 / 10 · First Class Honours</p>
           <p class="edu-modules">Artificial Intelligence · Data Structures · OOP · Database Management Systems · Operating Systems · Design and Analysis of Algorithms</p>
         </div>
-
       </div>
 
-      <!-- Certs -->
       <div class="certs-block reveal" style="--d:0.15s">
-        <h3 class="certs-label">Certifications</h3>
+        <h4 class="certs-label">Certifications</h4>
         <div class="certs-flex">
           <div class="cert-chip"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="" onerror="this.style.display='none'">AWS Certified Cloud Practitioner</div>
           <div class="cert-chip"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="" onerror="this.style.display='none'">Deep Learning with PyTorch: GANs</div>
           <div class="cert-chip"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" alt="" onerror="this.style.display='none'">ML Pipelines with Azure ML Studio</div>
           <div class="cert-chip"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="" onerror="this.style.display='none'">Transfer Learning for NLP — TensorFlow</div>
-          <div class="cert-chip"><img src="https://cdn.simpleicons.org/google/4285F4" alt="" onerror="this.style.display='none'">AI-Powered Ads — Google Skillshop</div>
+          <div class="cert-chip">Intro to Big Data — UC San Diego</div>
+          <div class="cert-chip">Business Analysis &amp; Process Management</div>
           <div class="cert-chip"><img src="https://cdn.simpleicons.org/jira/0052CC" alt="" onerror="this.style.display='none'">Automate with Jira</div>
-          <div class="cert-chip no-img">Intro to Big Data — UC San Diego</div>
-          <div class="cert-chip no-img">Machine Learning for All — Univ. of London</div>
-          <div class="cert-chip"><img src="https://logo.clearbit.com/ea.com" alt="" onerror="this.style.display='none'">EA Product Management Simulation</div>
-          <div class="cert-chip"><img src="https://logo.clearbit.com/tata.com" alt="" onerror="this.style.display='none'">Tata Data Visualisation Simulation</div>
-          <div class="cert-chip"><img src="https://logo.clearbit.com/accenture.com" alt="" onerror="this.style.display='none'">Accenture Nordics Consultant Simulation</div>
-          <div class="cert-chip no-img">Business Analysis &amp; Process Management</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section section-alt contact-section">
+  <section id="contact" class="section contact-section">
     <div class="container">
-      <div class="contact-center reveal">
+      <div class="contact-wrap reveal">
+        <div class="sec-label">
+          <span class="sec-idx">07</span>
+          <span class="sec-line"></span>
+        </div>
         <p class="section-eyebrow">Contact</p>
-        <h2 class="contact-big">Let's build<br/><em>something great.</em></h2>
-        <p class="contact-sub">Open to ML Engineering, AI Systems, and Data Analytics roles.<br/>My inbox is always open.</p>
-        <a href="mailto:justincyrilanto@gmail.com" class="contact-main-btn">Say Hello</a>
+        <h2 class="contact-big">
+          Let's build<br><em>something great.</em>
+        </h2>
+        <p class="contact-sub">Open to ML Engineering, Agentic AI, and Data Analytics roles.<br>My inbox is always open.</p>
+        <a href="mailto:justincyrilanto@gmail.com" class="cta-primary contact-cta">Say Hello →</a>
         <div class="contact-social-row">
           <a href="https://linkedin.com/in/reachcyrilanto" target="_blank">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             LinkedIn
           </a>
           <a href="https://github.com/Cyrilanto16" target="_blank">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
             GitHub
           </a>
           <a href="mailto:justincyrilanto@gmail.com">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             Email
           </a>
         </div>
@@ -442,6 +593,27 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <!-- PUBLICATION ACCESS MODAL -->
+  <div id="pub-modal" class="pub-modal" role="dialog" aria-modal="true" style="display:none">
+    <div class="pub-modal-backdrop" onclick="closePubModal()"></div>
+    <div class="pub-modal-box">
+      <button class="pub-modal-close" onclick="closePubModal()" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="pub-modal-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </div>
+      <h3>Access Research Paper</h3>
+      <p>Enter the access password, or request access via email.</p>
+      <input type="password" id="pub-pwd" class="pub-pwd-input" placeholder="Password" autocomplete="off">
+      <div id="pub-error" class="pub-error" style="display:none">Incorrect password. Try requesting access instead.</div>
+      <div class="pub-modal-btns">
+        <button class="cta-primary" onclick="checkPubPassword()">Unlock</button>
+        <a href="mailto:justincyrilanto@gmail.com?subject=Research Paper Access Request" class="cta-ghost">Request via email</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
 </body>
 </html>
